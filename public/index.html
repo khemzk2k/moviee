@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover and search for your favorite movies with trailers.">
+    <title>CineStream | Movie Search</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Hero Section with Background Video or Image -->
+        <header class="hero" id="hero">
+            <div class="hero-overlay"></div>
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fa-solid fa-film"></i> CineStream
+                </div>
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search for movies...">
+                    <button id="searchBtn"><i class="fa-solid fa-search"></i></button>
+                </div>
+            </nav>
+            <div class="hero-content">
+                <h1 id="heroTitle">Discover the Magic of Cinema</h1>
+                <p id="heroOverview">Explore the latest and greatest movies, watch trailers, and find your next favorite film.</p>
+                <button class="btn primary-btn" id="watchTrailerBtn" style="display: none;">
+                    <i class="fa-solid fa-play"></i> Watch Trailer
+                </button>
+            </div>
+            <!-- Embedded Video for Hero (Background) -->
+            <div id="heroVideoContainer" class="hero-video-container"></div>
+        </header>
+
+        <main>
+            <section class="movies-section">
+                <h2 id="sectionTitle">Trending Now</h2>
+                <div class="movies-grid" id="moviesGrid">
+                    <!-- Movie cards will be injected here -->
+                </div>
+            </section>
+        </main>
+        
+        <!-- Trailer Modal -->
+        <div id="trailerModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="video-wrapper">
+                    <iframe id="trailerIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
